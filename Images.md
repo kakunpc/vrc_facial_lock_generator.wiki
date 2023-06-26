@@ -13,3 +13,5 @@
 ![](https://github.com/kakunpc/vrc_facial_lock_generator/assets/15257475/e76a889b-8418-4acd-8d7d-f84e252ab2ca)
 
 ![](https://github.com/kakunpc/vrc_facial_lock_generator/assets/15257475/5670260b-61e7-4dcd-9843-4165f0252716)
+
+<img width="665" alt="image" src="https://github.com/kakunpc/vrc_facial_lock_generator/assets/15257475/74a4985f-9435-497f-a0eb-731dbb352508">
